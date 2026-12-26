@@ -76,70 +76,14 @@
                   <li>🎉 One paper was accepted to <a href="data/focused-human-body/">CVPR 2025</a>.</li>
                 </ul>
 
-                <h2 id="research">Research Directions</h2>
-                <div class="directions">
-                  <p><strong>3D/4D World Models.</strong> At ByteDance, I study how to reconstruct large scenes from long image sequences and model how people and objects move through them. I work on feed-forward 3D Gaussian Splatting and incremental reconstruction.</p>
-                  <p><strong>Spatial Intelligence &amp; Localization.</strong> I build maps from images and estimate camera poses across devices, including cameras with fisheye lenses. With the PICO team, I worked on the <a href="https://localizoo.com/static/CroCoDL_ICCV_2025/Report_PICO_Bytedance_Inc.pdf">winning solution</a> to the ICCV 2025 CroCoDL Challenge.</p>
-                  <p><strong>Generative 3D Vision &amp; Scene Editing.</strong> I use neural radiance fields, Gaussian Splatting and diffusion models to remove unwanted objects and reconstruct the surfaces behind them consistently across viewpoints.</p>
-                  <p><strong>Embodied AI &amp; Robotics.</strong> I study how robots identify objects in 3D scenes from language and how two robotic hands use vision and touch to manipulate objects together.</p>
-                </div>
-
-                <h2 id="highlights">Research Highlights</h2>
-                <div class="highlights">
-                  <figure>
-                    <a href="https://arxiv.org/abs/2610.28351">
-                      <span class="preview"><img src="research/12-10.png" alt="Color-coded motion of a person in a street scene"></span>
-                      RayCo4D
-                    </a>
-                    <figcaption>Reconstructing a moving 3D scene from a single video.</figcaption>
-                  </figure>
-                  <figure>
-                    <a href="data/MACE/">
-                      <span class="preview mace"><img src="research/4-3.jpg" alt="Building façade rendered by MACE"></span>
-                      MACE
-                    </a>
-                    <figcaption>Camera localization and rendering in large scenes with a mixture of experts.</figcaption>
-                  </figure>
-                  <figure>
-                    <video class="preview" controls muted playsinline preload="metadata" poster="research/bench.png" src="research/bench.mp4" aria-label="Bench2Dex simulation of two robotic hands manipulating objects"></video>
-                    <a href="https://bench2dex.github.io/">Bench2Dex</a>
-                    <figcaption>Testing how different robotic hands use vision and touch to work in pairs.</figcaption>
-                  </figure>
-                  <figure>
-                    <a href="data/nerf-mir/">
-                      <span class="preview"><img src="research/0-11.jpg" alt="A tabletop scene from the NeRF-MIR experiments"></span>
-                      NeRF-MIR
-                    </a>
-                    <figcaption>Restoring missing image regions using views from other cameras.</figcaption>
-                  </figure>
-                  <figure>
-                    <button type="button" class="preview comparison" aria-label="Show scene after object removal" aria-pressed="false">
-                      <img src="research/3-3.jpg" alt="Toy bulldozer on a wooden floor">
-                      <img src="research/3-2.jpg" alt="Floor after removal" hidden>
-                      <span>Show after</span>
-                    </button>
-                    <a href="data/ICRA26-semantic-guided-progressive/">Progressive Object Removal</a>
-                    <figcaption>Removing objects from 3D Gaussian scenes using semantic cues.</figcaption>
-                  </figure>
-                  <figure>
-                    <a href="https://arxiv.org/abs/2609.21437">
-                      <span class="preview"><img src="research/13-3.jpg" alt="Indoor scene from the reconstruction experiments"></span>
-                      Think Locally, Refine Globally
-                    </a>
-                    <figcaption>Reconstructing long image sequences with limited memory.</figcaption>
-                  </figure>
-                </div>
-                <script>
-                  const comparison = document.querySelector('.comparison');
-                  comparison.addEventListener('click', () => {
-                    const after = comparison.getAttribute('aria-pressed') !== 'true';
-                    comparison.setAttribute('aria-pressed', String(after));
-                    comparison.setAttribute('aria-label', 'Show scene ' + (after ? 'before' : 'after') + ' object removal');
-                    comparison.querySelectorAll('img').forEach((img, i) => img.hidden = i !== Number(after));
-                    comparison.querySelector('span').textContent = after ? 'Show before' : 'Show after';
-                  });
-                </script>
-                <h2 id="publications">Publications</h2>
+                <h2>Research</h2>
+                <p>
+                  I study 3D vision systems for reconstructing, generating, editing,
+                  and understanding complex humans, objects, and scenes. My current
+                  focus is on end-to-end visual geometry models, large-scale fisheye
+                  reconstruction, feed-forward 3D Gaussian Splatting mapping and
+                  localization, and long-sequence offline and incremental reconstruction.
+                </p>
               </td>
             </tr>
           </tbody></table>
