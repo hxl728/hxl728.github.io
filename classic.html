@@ -13,24 +13,10 @@
   </head>
 
   <body>
-    <div style="text-align:center;padding:12px;background:#eff6ff">
-      <a href="./#top" id="latest">← Updated homepage</a> &nbsp; · &nbsp;
-      <button id="default-page" style="cursor:pointer">Make classic my default</button>
+    <div style="text-align:center;padding:12px">
+      <a href="./#news">Latest news on the homepage</a>
     </div>
-    <script>
-      const pref = document.getElementById("default-page");
-      function updatePref() {
-        pref.textContent = localStorage.homeVersion === "classic" ? "Use updated homepage by default" : "Make classic my default";
-      }
-      try {
-        updatePref();
-        pref.onclick = () => {
-          localStorage.homeVersion = localStorage.homeVersion === "classic" ? "latest" : "classic";
-          updatePref();
-        };
-        document.getElementById("latest").onclick = () => localStorage.removeItem("homeVersion");
-      } catch { pref.hidden = true; }
-    </script>
+
     <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
       <tr style="padding:0px">
         <td style="padding:0px">
