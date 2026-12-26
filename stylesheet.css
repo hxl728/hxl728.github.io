@@ -150,3 +150,47 @@ span.highlight {
     display: inline-block;
     border-radius: 10px;
 }
+
+.directions p { line-height: 1.45; margin: 10px 0; }
+#highlights { margin-top: 26px; }
+.highlights {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 16px;
+  margin: 14px 0 28px;
+}
+.highlights figure { margin: 0; line-height: 1.35; }
+.highlights a { font-weight: bold; }
+.highlights figcaption { color: #474747; margin-top: 3px; }
+.highlights .preview {
+  display: block;
+  position: relative;
+  width: 100%;
+  aspect-ratio: 1.85;
+  overflow: hidden;
+  margin: 0 0 7px;
+  border-radius: 4px;
+  background: #eee;
+  object-fit: cover;
+}
+.preview img { width: 100%; height: 100%; object-fit: cover; }
+.preview img:not([hidden]) { display: block; }
+/* Show the MACE rendering in the center of the comparison figure. */
+.preview.mace img { position: absolute; width: 377%; height: auto; left: -138.5%; top: -143%; }
+button.comparison { padding: 0; border: 0; cursor: pointer; }
+.comparison span {
+  position: absolute;
+  bottom: 6px;
+  right: 6px;
+  padding: 3px 7px;
+  background: #000c;
+  color: white;
+  border-radius: 3px;
+  font-size: 12px;
+}
+@media (max-width: 660px) {
+  .highlights { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px 12px; }
+}
+@media (max-width: 440px) {
+  .highlights { grid-template-columns: minmax(0, 1fr); }
+}
