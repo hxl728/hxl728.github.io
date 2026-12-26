@@ -138,6 +138,205 @@ window.SITE_DATA = {
       ]
     },
     {
+      "title": "NeRF-MIR: Towards High-Quality Restoration of Masked Images with Neural Radiance Fields",
+      "authors": "Xianliang Huang, Zhizhou Zhong, Shuhang Chen, Yi Xu, Juhong Guan, Shuigeng Zhou",
+      "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2026",
+      "note": "First-author journal publication",
+      "abstract": "A NeRF-based masked image restoration framework that introduces patch-based entropy ray emission and progressively iterative restoration to improve texture recovery across views.",
+      "image": "assets/publications/nerf-mir.png",
+      "imageAlt": "NeRF-MIR masked image restoration examples",
+      "tags": [
+        "NeRF",
+        "Image Restoration",
+        "Multi-view Learning"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2601.17350"
+        }
+      ]
+    },
+    {
+      "title": "Semantic-Guided Progressive Object Removal with Gaussian Splatting",
+      "authors": "Xianliang Huang, Chen Xiao, Yuanxiang Ni, Guanming Liu, Mingkai Liu, Dikai Fan, Xiao Liu, Hao Zhang",
+      "venue": "ICRA, 2026 · Accepted",
+      "note": "First-author robotics-oriented selected publication",
+      "abstract": "A Gaussian Splatting based 3D object removal framework that connects semantic guidance, progressive scene editing, and robotics-relevant scene representation.",
+      "image": "assets/publications/semantic-guided-progressive.png",
+      "imageAlt": "Semantic-guided progressive object removal pipeline",
+      "tags": [
+        "3DGS",
+        "Scene Editing",
+        "Robotics"
+      ],
+      "links": []
+    },
+    {
+      "title": "OV3DSeg-VGGT: Open-Vocabulary 3D Segmentation with Visual Geometry-Grounded Transformers",
+      "authors": "Jingke Zhou, Xianliang Huang, Yixin Ren, Dikai Fan, Shengyu Gu, Bin Tian, Xiao Liu, Tianjia Shao",
+      "venue": "Visual Informatics, 10(3), 100311, 2026",
+      "tags": [
+        "3D Segmentation",
+        "Open Vocabulary"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1016/j.visinf.2026.100311"
+        }
+      ]
+    },
+    {
+      "title": "CoGeo-GS: Concept-Driven and Geometry-Aware Multi-Object Removal in 3D Scenes",
+      "authors": "Yuanxiang Ni, Xianliang Huang, Chenhang Ma, Chen Xiao, Yuewen Ma, Ruxin Wang, Hao Zhang",
+      "venue": "ICME, 2026",
+      "tags": [
+        "3DGS",
+        "Object Removal"
+      ],
+      "links": [
+        {
+          "label": "Paper",
+          "url": "https://doi.org/10.1109/ICME66108.2026.11791737"
+        }
+      ]
+    },
+    {
+      "title": "DAC-MACE: Context-Conditioned Expert Routing for Compact Scene Coordinate Regression in Camera Relocalization",
+      "authors": "Dingying Fan, Mingkai Liu, Haohua Que, Haojia Gao, Xianliang Huang, Qian Zhang, Xueqian Wang, Fei Qiao",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "Camera Relocalization",
+        "Mixture of Experts"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2611.10263"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2611.10263"
+        }
+      ]
+    },
+    {
+      "title": "RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction",
+      "authors": "Yuanxiang Ni, Xianliang Huang, Ruihan Hou, Feng Xie, Hao Zhang",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "4D Reconstruction",
+        "Motion Modeling"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2610.28351"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2610.28351"
+        }
+      ]
+    },
+    {
+      "title": "Think Locally, Refine Globally for Memory-Efficient 3D Reconstruction",
+      "authors": "Jingke Zhou, Chenhang Ma, Zhizhou Zhong, Mingkai Liu, Zhuang Zhou, Yicheng Ji, Binghua Su, Bo Cai, Xianliang Huang",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "3D Reconstruction",
+        "Memory Efficiency"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.21437"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2609.21437"
+        }
+      ]
+    },
+    {
+      "title": "Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands",
+      "authors": "Zhenjie Yang, Yideng Zhang, Dongjie Zhang, Chenyu Jiang, Xianshuai Liu, Yufeng Li, Zuhao Ge, Xingyu Jiao, Zheng Zhang, Kaiyu He, He Wang, Yuwen Zhong, Yi Deng, Muyun Jiang, Xianliang Huang, Haisheng Su, Donghang Zhang, Jian Zhang, Xue Yang, Hongyang Li, Zuxuan Wu, Yu-Gang Jiang, Xiaosong Jia, Junchi Yan",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "Dexterous Manipulation",
+        "Visuo-Tactile Sensing"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2609.15726"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2609.15726"
+        }
+      ]
+    },
+    {
+      "title": "ACEsplat: Accelerated 3D Gaussian Scene Regression via RGB and Poses Only",
+      "authors": "Mingkai Liu, Haohua Que, Dikai Fan, Haojia Gao, Tianle Zhu, Handong Yao, Qian Zhang, Ruopeng Zhang, Xianliang Huang, Fei Qiao",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "3DGS",
+        "Scene Regression"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2606.22091"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2606.22091"
+        }
+      ]
+    },
+    {
+      "title": "IntPro: Context-Aware Intent Inference via Selective Retrieval from User History",
+      "authors": "Guanming Liu, Meng Wu, Peng Zhang, Yu Zhang, Yubo Shu, Xianliang Huang, Kainan Tu, Ning Gu, Liuxin Zhang, Qianying Wang, Tun Lu",
+      "venue": "arXiv preprint, 2026",
+      "tags": [
+        "Intent Inference",
+        "Retrieval"
+      ],
+      "links": [
+        {
+          "label": "arXiv",
+          "url": "https://arxiv.org/abs/2603.03325"
+        },
+        {
+          "label": "PDF",
+          "url": "https://arxiv.org/pdf/2603.03325"
+        }
+      ]
+    },
+    {
+      "title": "A Focused Human Body Model for Accurate Anthropometric Measurements Extraction",
+      "authors": "Shuhang Chen*, Xianliang Huang*, Zhizhou Zhong, Juhong Guan, Shuigeng Zhou",
+      "venue": "CVPR, 2025",
+      "note": "Co-first-author selected publication",
+      "abstract": "A focused human body model and multimodal benchmark for extracting accurate anthropometric measurements from reconstructed human geometry.",
+      "image": "assets/publications/focused-human-body.png",
+      "imageAlt": "Focused Human Body Model measurement extraction examples",
+      "tags": [
+        "Human Body Model",
+        "Benchmark",
+        "Embodied Perception"
+      ],
+      "links": [
+        {
+          "label": "CVF",
+          "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_A_Focused_Human_Body_Model_for_Accurate_Anthropometric_Measurements_Extraction_CVPR_2025_paper.html"
+        }
+      ]
+    },
+    {
       "title": "IDDR-NGP: Incorporating Detectors for Distractor Removal with Instant Neural Radiance Field",
       "authors": "Xianliang Huang, Jiajie Gou, Shuhang Chen, Zhizhou Zhong, Jihong Guan, Shuigeng Zhou",
       "venue": "ACM Multimedia, 2023 · Oral",
@@ -166,46 +365,6 @@ window.SITE_DATA = {
       ]
     },
     {
-      "title": "A Focused Human Body Model for Accurate Anthropometric Measurements Extraction",
-      "authors": "Shuhang Chen*, Xianliang Huang*, Zhizhou Zhong, Juhong Guan, Shuigeng Zhou",
-      "venue": "CVPR, 2025",
-      "note": "Co-first-author selected publication",
-      "abstract": "A focused human body model and multimodal benchmark for extracting accurate anthropometric measurements from reconstructed human geometry.",
-      "image": "assets/publications/focused-human-body.png",
-      "imageAlt": "Focused Human Body Model measurement extraction examples",
-      "tags": [
-        "Human Body Model",
-        "Benchmark",
-        "Embodied Perception"
-      ],
-      "links": [
-        {
-          "label": "CVF",
-          "url": "https://openaccess.thecvf.com/content/CVPR2025/html/Chen_A_Focused_Human_Body_Model_for_Accurate_Anthropometric_Measurements_Extraction_CVPR_2025_paper.html"
-        }
-      ]
-    },
-    {
-      "title": "NeRF-MIR: Towards High-Quality Restoration of Masked Images with Neural Radiance Fields",
-      "authors": "Xianliang Huang, Zhizhou Zhong, Shuhang Chen, Yi Xu, Juhong Guan, Shuigeng Zhou",
-      "venue": "IEEE Transactions on Neural Networks and Learning Systems, 2026",
-      "note": "First-author journal publication",
-      "abstract": "A NeRF-based masked image restoration framework that introduces patch-based entropy ray emission and progressively iterative restoration to improve texture recovery across views.",
-      "image": "assets/publications/nerf-mir.png",
-      "imageAlt": "NeRF-MIR masked image restoration examples",
-      "tags": [
-        "NeRF",
-        "Image Restoration",
-        "Multi-view Learning"
-      ],
-      "links": [
-        {
-          "label": "arXiv",
-          "url": "https://arxiv.org/abs/2601.17350"
-        }
-      ]
-    },
-    {
       "title": "Hybrid Electromagnetic Inversion of 3-D Irregular Scatterers Embedded in Layered Media by VBIM and MET",
       "authors": "Xianliang Huang, Jiawen Li, Yanjin Chen, Feng Han, Qinghuo Liu",
       "venue": "IEEE Transactions on Antennas and Propagation, 2020",
@@ -224,21 +383,6 @@ window.SITE_DATA = {
           "url": "https://doi.org/10.1109/TAP.2020.2985156"
         }
       ]
-    },
-    {
-      "title": "Semantic-Guided Progressive Object Removal with Gaussian Splatting",
-      "authors": "Xianliang Huang, Chen Xiao, Yuanxiang Ni, Guanming Liu, Mingkai Liu, Dikai Fan, Xiao Liu, Hao Zhang",
-      "venue": "ICRA, 2026 · Accepted",
-      "note": "First-author robotics-oriented selected publication",
-      "abstract": "A Gaussian Splatting based 3D object removal framework that connects semantic guidance, progressive scene editing, and robotics-relevant scene representation.",
-      "image": "assets/publications/semantic-guided-progressive.png",
-      "imageAlt": "Semantic-guided progressive object removal pipeline",
-      "tags": [
-        "3DGS",
-        "Scene Editing",
-        "Robotics"
-      ],
-      "links": []
     }
   ],
   "projects": [
@@ -285,26 +429,6 @@ window.SITE_DATA = {
           "url": "https://doi.org/10.1109/TAP.2020.2985156"
         }
       ]
-    }
-  ],
-  "education": [
-    {
-      "period": "2021.09-2025.06",
-      "role": "Ph.D. in Electronic Information / Computer Science",
-      "place": "Fudan University",
-      "detail": "Advisor: Prof. Shuigeng Zhou. Dissertation direction: multi-view image generation, restoration, and reconstruction."
-    },
-    {
-      "period": "2018.09-2021.06",
-      "role": "M.S. in Wireless Physics",
-      "place": "Xiamen University",
-      "detail": "Advisor: Prof. Qinghuo Liu. Research on electromagnetic inversion and AI-assisted physical modeling."
-    },
-    {
-      "period": "2014.09-2018.06",
-      "role": "B.S. in Mathematics and Applied Mathematics",
-      "place": "Nanchang University",
-      "detail": "Foundation in mathematical modeling, optimization, and computation."
     }
   ],
   "experience": [

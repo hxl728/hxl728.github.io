@@ -127,7 +127,6 @@
       `;
     }).join("");
   };
-  renderCvItems("education-list", data.education || []);
   renderCvItems("experience-list", data.experience || []);
   renderCvItems("teaching-list", data.teaching || [], "teaching");
 
