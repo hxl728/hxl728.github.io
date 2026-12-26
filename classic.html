@@ -1,0 +1,471 @@
+<!DOCTYPE HTML>
+<html lang="en">
+  <head>
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+
+    <title>Xianliang Huang</title>
+
+    <meta name="author" content="Xianliang Huang">
+    <meta name="description" content="Xianliang Huang's academic homepage">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="images/favicon/favicon.ico" type="image/x-icon">
+    <link rel="stylesheet" type="text/css" href="stylesheet.css">
+  </head>
+
+  <body>
+    <div style="text-align:center;padding:12px;background:#eff6ff">
+      <a href="./#top" id="latest">← Updated homepage</a> &nbsp; · &nbsp;
+      <button id="default-page" style="cursor:pointer">Make classic my default</button>
+    </div>
+    <script>
+      const pref = document.getElementById("default-page");
+      function updatePref() {
+        pref.textContent = localStorage.homeVersion === "classic" ? "Use updated homepage by default" : "Make classic my default";
+      }
+      try {
+        updatePref();
+        pref.onclick = () => {
+          localStorage.homeVersion = localStorage.homeVersion === "classic" ? "latest" : "classic";
+          updatePref();
+        };
+        document.getElementById("latest").onclick = () => localStorage.removeItem("homeVersion");
+      } catch { pref.hidden = true; }
+    </script>
+    <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+      <tr style="padding:0px">
+        <td style="padding:0px">
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr style="padding:0px">
+              <td style="padding:2.5%;width:63%;vertical-align:middle">
+                <p class="name" style="text-align:center;">
+                  Xianliang Huang
+                </p>
+                <p>
+                  I am a physics-grounded 3D world model Algorithm Researcher at ByteDance, working on
+                  neural rendering, physical inverse problems, large-scale scene reconstruction and 3D scene generation. I received my Ph.D. in
+                  Electronic Information from the
+                  <a href="https://cs.fudan.edu.cn/">School of Computer Science and Technology</a>,
+                  <a href="https://www.fudan.edu.cn/main.htm">Fudan University</a>
+                  in 2025, advised by
+                  <a href="https://admis.fudan.edu.cn/sgzhou/main.htm">Prof. Shuigeng Zhou</a>.
+                  <!-- Before that, I received my M.S. degree in Radio Physics from
+                  Xiamen University and my B.S. degree in Mathematics and Applied
+                  Mathematics from Nanchang University. -->
+                </p>
+                <p>
+                  My research interests include computer vision, neural rendering,
+                  multimodal learning, and visual geometry foundation models for
+                  3D human, object, and scene generation, editing, and reconstruction.
+                  My recent work covers digital humans, multi-view face generation,
+                  dynamic object removal, diffusion-guided editing, NeRF, 3D Gaussian
+                  Splatting, and 4D Gaussian Splatting.
+                </p>
+                <p style="text-align:center">
+                  <a href="mailto:huangxl21@m.fudan.edu.cn">Email</a> &nbsp;/&nbsp;
+                  <a href="data/cv_hxl.pdf">CV</a> &nbsp;/&nbsp;
+                  <a href="https://scholar.google.com/citations?user=o39MFWsAAAAJ&hl=zh-CN">Google Scholar</a> &nbsp;/&nbsp;
+                  <a href="https://github.com/hxl728">GitHub</a> &nbsp;/&nbsp;
+                  <a href="academic_homepage/">New Homepage</a>
+                </p>
+              </td>
+              <td style="padding:2.5%;width:37%;max-width:37%">
+                <a href="images/hxl_image.png"><img style="width:100%;max-width:100%;object-fit:cover;border-radius:50%;" alt="profile photo" src="images/hxl.jpg" class="hoverZoomLink"></a>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Research</h2>
+                <p>
+                  I study 3D vision systems for reconstructing, generating, editing,
+                  and understanding complex humans, objects, and scenes. My current
+                  focus is on end-to-end visual geometry models, large-scale fisheye
+                  reconstruction, feed-forward 3D Gaussian Splatting mapping and
+                  localization, and long-sequence offline and incremental reconstruction.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr bgcolor="#ffffd0">
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/nerf-mir/">
+                  <span class="papertitle">NeRF-MIR: Toward High-Quality Restoration of Masked Images With Neural Radiance Fields</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Zhizhou Zhong, Shuhang Chen, Yi Xu, Jihong Guan, Shuigeng Zhou
+                <br>
+                <em>IEEE Transactions on Neural Networks and Learning Systems</em>, 2026
+                <br>
+                <a href="data/nerf-mir/">project page</a>
+                /
+                <a href="https://doi.org/10.1109/TNNLS.2026.3651302">paper</a>
+                /
+                <a href="data/nerf-mir/NeRF-MIR.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr bgcolor="#ffffd0">
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/iddr-ngp/">
+                  <span class="papertitle">IDDR-NGP: Incorporating Detectors for Distractor Removal with Instant Neural Radiance Field</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Jiajie Gou, Shuhang Chen, Zhizhou Zhong, Jihong Guan, Shuigeng Zhou
+                <br>
+                <em>ACM Multimedia</em>, Oral, CCF-A
+                <br>
+                <a href="data/iddr-ngp/">project page</a>
+                /
+                <a href="https://dl.acm.org/doi/abs/10.1145/3581783.3612045">paper</a>
+                /
+                <a href="data/iddr-ngp/IDDR-NGP.pdf" download>pdf</a>
+                <p></p>
+                <p>Detector-guided distractor removal with Instant Neural Radiance Fields.</p>
+              </td>
+            </tr>
+
+            <tr bgcolor="#ffffd0">
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/focused-human-body/">
+                  <span class="papertitle">A Focused Human Body Model for Accurate Anthropometric Measurements Extraction</span>
+                </a>
+                <br>
+                Shuhang Chen*, <strong>Xianliang Huang</strong>*, Zhizhou Zhong, Juhong Guan, Shuigeng Zhou
+                <br>
+                <em>CVPR</em>, 2025, CCF-A
+                <br>
+                <a href="data/focused-human-body/">project page</a>
+                /
+                <a href="https://openaccess.thecvf.com/content/CVPR2025/html/Chen_A_Focused_Human_Body_Model_for_Accurate_Anthropometric_Measurements_Extraction_CVPR_2025_paper.html">paper</a>
+                /
+                <a href="data/focused-human-body/A_Focused_Human_Body_Model_for_Accurate_Anthropometric_Measurements_Extraction_CVPR_2025_paper.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr bgcolor="#ffffd0">
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/ICRA26-semantic-guided-progressive/">
+                  <span class="papertitle">Semantic-Guided Progressive Object Removal with Gaussian Splatting</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Chen Xiao, Yuanxiang Ni, Guanming Liu, Mingkai Liu, Dikai Fan, Xiao Liu, Hao Zhang
+                <br>
+                <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2026, CCF-B
+                <br>
+                <a href="data/ICRA26-semantic-guided-progressive/">project page</a>
+                /
+                <a href="https://arxiv.org/abs/2607.04144">arXiv</a>
+                /
+                <a href="data/ICRA26-semantic-guided-progressive/ICRA2026__Semantic_Guided_Progressive_Object_Removal__camera_ready_version_.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/MACE/">
+                  <span class="papertitle">MACE: Mixture-of-Experts Accelerated Coordinate Encoding for Large-Scale Scene Localization and Rendering</span>
+                </a>
+                <br>
+                Mingkai Liu, Dikai Fan, Haohua Que, Haojia Gao, Xiao Liu, Shuxue Peng, Meixia Lin, Shengyu Gu, Ruicong Ye, Wanli Qiu, Handong Yao, Ruopeng Zhang, <strong>Xianliang Huang</strong>*
+                <br>
+                <em>IEEE International Conference on Robotics and Automation (ICRA)</em>, 2026, CCF-B
+                <br>
+                <a href="https://uga-mobility-lab.github.io/.github/papers/mace.html"><strong style="color:#aa2727">Best Paper Award</strong></a> for the preliminary version at the Edge AI for Robotics Workshop, IROS 2025
+                <br>
+                <a href="data/MACE/">project page</a>
+                /
+                <a href="https://doi.org/10.1109/ICRA57385.2026.11696040">paper</a>
+                /
+                <a href="https://arxiv.org/abs/2510.14251">arXiv</a>
+                /
+                <a href="data/MACE/MACE.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://doi.org/10.1016/j.visinf.2026.100311">
+                  <span class="papertitle">OV3DSeg-VGGT: Open-Vocabulary 3D Segmentation with Visual Geometry-Grounded Transformers</span>
+                </a>
+                <br>
+                Jingke Zhou, <strong>Xianliang Huang</strong>, Yixin Ren, Dikai Fan, Shengyu Gu, Bin Tian, Xiao Liu, Tianjia Shao
+                <br>
+                <em>Visual Informatics</em>, 10(3), 100311, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://doi.org/10.1109/ICME66108.2026.11791737">
+                  <span class="papertitle">CoGeo-GS: Concept-Driven and Geometry-Aware Multi-Object Removal in 3D Scenes</span>
+                </a>
+                <br>
+                Yuanxiang Ni, <strong>Xianliang Huang</strong>, Chenhang Ma, Chen Xiao, Yuewen Ma, Ruxin Wang, Hao Zhang
+                <br>
+                <em>IEEE International Conference on Multimedia and Expo (ICME)</em>, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/ICME-DR-Net/">
+                  <span class="papertitle">DR-Net: A Multi-View Face Synthesis Network Driven by Dual Representation</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Yining Lang, Ying Guo, Yuan He, Hui Xue, Li Zhao, Shuigeng Zhou
+                <br>
+                <em>IEEE International Conference on Multimedia and Expo (ICME)</em>, 2023, Oral, CCF-B
+                <br>
+                <a href="data/ICME-DR-Net/">project page</a>
+                /
+                <a href="https://ieeexplore.ieee.org/abstract/document/10219741">paper</a>
+                /
+                <a href="data/ICME-DR-Net/ICME_2023_DR_Net_Camera_ready_version_.pdf" download>pdf</a>
+                <p></p>
+                <p>A multi-view face synthesis method based on dual representation.</p>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/hi-nerf/">
+                  <span class="papertitle">Hi-NeRF: Hybridizing 2D Inpainting with Neural Radiance Fields for 3D Scene Inpainting</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Shuhang Chen, Zhizhou Zhong, Jiajie Gou, Jihong Guan, Shuigeng Zhou
+                <br>
+                <em>ACCV</em>, 2024, CCF-C
+                <br>
+                <a href="data/hi-nerf/">project page</a>
+                /
+                <a href="https://openaccess.thecvf.com/content/ACCV2024/html/Huang_Hi-NeRF_Hybridizing_2D_Inpainting_with_Neural_Radiance_Fields_for_3D_ACCV_2024_paper.html">paper</a>
+                /
+                <a href="data/hi-nerf/Huang_Hi-NeRF_Hybridizing_2D_Inpainting_with_Neural_Radiance_Fields_for_3D_ACCV_2024_paper.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr bgcolor="#ffffd0">
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="data/hybrid-em-inversion/">
+                  <span class="papertitle">Hybrid Electromagnetic Inversion of 3-D Irregular Scatterers Embedded in Layered Media by VBIM and MET</span>
+                </a>
+                <br>
+                <strong>Xianliang Huang</strong>, Jiawen Li, Yanjin Chen, Feng Han, Qinghuo Liu
+                <br>
+                <em>IEEE Transactions on Antennas and Propagation</em>, JCR-Q1
+                <br>
+                <a href="data/hybrid-em-inversion/">project page</a>
+                /
+                <a href="https://ieeexplore.ieee.org/document/9062553">paper</a>
+                /
+                <a href="data/hybrid-em-inversion/MET-hxl.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">Fast and Reliable Reconstruction of 3-D Arbitrary Anisotropic Objects Buried in Layered Media by Cascaded Inverse Solvers</span>
+                <br>
+                <strong>Xianliang Huang</strong>, Jiawen Li, Jianliang Zhuo, Feng Han, Qinghuo Liu
+                <br>
+                <em>IEEE Geoscience and Remote Sensing Letters</em>, JCR-Q2
+                <br>
+                <a href="https://doi.org/10.1109/LGRS.2021.3076433">paper</a>
+                /
+                <a href="data/papers/Fast and Reliable Reconstruction of 3-D Arbitrary.pdf" download>pdf</a>
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2611.10263">
+                  <span class="papertitle">DAC-MACE: Context-Conditioned Expert Routing for Compact Scene Coordinate Regression in Camera Relocalization</span>
+                </a>
+                <br>
+                Dingying Fan, Mingkai Liu, Haohua Que, Haojia Gao, <strong>Xianliang Huang</strong>, Qian Zhang, Xueqian Wang, Fei Qiao
+                <br>
+                <em>arXiv preprint</em>, arXiv:2611.10263, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2610.28351">
+                  <span class="papertitle">RayCo4D: Ray-Conditioned Continuous Motion Model for Monocular 4D Dynamic Reconstruction</span>
+                </a>
+                <br>
+                Yuanxiang Ni, <strong>Xianliang Huang</strong>, Ruihan Hou, Feng Xie, Hao Zhang
+                <br>
+                <em>arXiv preprint</em>, arXiv:2610.28351, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2609.21437">
+                  <span class="papertitle">Think Locally, Refine Globally for Memory-Efficient 3D Reconstruction</span>
+                </a>
+                <br>
+                Jingke Zhou, Chenhang Ma, Zhizhou Zhong, Mingkai Liu, Zhuang Zhou, Yicheng Ji, Binghua Su, Bo Cai, <strong>Xianliang Huang</strong>*
+                <br>
+                <em>arXiv preprint</em>, arXiv:2609.21437, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2609.15726">
+                  <span class="papertitle">Bench2Dex: Benchmarking Visuo-Tactile Bimanual Dexterous Manipulation Across Dexterous Hands</span>
+                </a>
+                <br>
+                Zhenjie Yang, Yideng Zhang, Dongjie Zhang, Chenyu Jiang, Xianshuai Liu, Yufeng Li, Zuhao Ge, Xingyu Jiao, Zheng Zhang, Kaiyu He, He Wang, Yuwen Zhong, Yi Deng, Muyun Jiang, <strong>Xianliang Huang</strong>, Haisheng Su, Donghang Zhang, Jian Zhang, Xue Yang, Hongyang Li, Zuxuan Wu, Yu-Gang Jiang, Xiaosong Jia, Junchi Yan
+                <br>
+                <em>arXiv preprint</em>, arXiv:2609.15726, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2606.22091">
+                  <span class="papertitle">ACEsplat: Accelerated 3D Gaussian Scene Regression via RGB and Poses Only</span>
+                </a>
+                <br>
+                Mingkai Liu, Haohua Que, Dikai Fan, Haojia Gao, Tianle Zhu, Handong Yao, Qian Zhang, Ruopeng Zhang, <strong>Xianliang Huang</strong>, Fei Qiao
+                <br>
+                <em>arXiv preprint</em>, arXiv:2606.22091, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <a href="https://arxiv.org/abs/2603.03325">
+                  <span class="papertitle">IntPro: Context-Aware Intent Inference via Selective Retrieval from User History</span>
+                </a>
+                <br>
+                Guanming Liu, Meng Wu, Peng Zhang, Yu Zhang, Yubo Shu, <strong>Xianliang Huang</strong>, Kainan Tu, Ning Gu, Liuxin Zhang, Qianying Wang, Tun Lu
+                <br>
+                <em>arXiv preprint</em>, arXiv:2603.03325, 2026
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span id="manuscripts" class="papertitle">A Cascade 3D Inpainting Scheme Combined Multi-view Diffusion Prior with Gaussian Splatting</span>
+                <br>
+                <strong>Xianliang Huang</strong>, Chen Xiao, Shuhang Chen, Jiajie Gou, Jihong Guan, Shuigeng Zhou
+                <br>
+                <em>IEEE Transactions on Cybernetics</em>, under review
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">FiSh3R: Visual Geometry Transformer for Distortion-Aware Fisheye Reconstruction</span>
+                <br>
+                <strong>Xianliang Huang</strong>, Chen Xiao, Mingkai Liu, Jingke Zhou, Dikai Fan, Yuewen Ma, Xiao Liu, Shuigeng Zhou
+                <br>
+                <em>CVPR</em>, 2026, under review
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">Separable Policy Learning for Emergency Vehicle Prioritized Traffic Signal Control</span>
+                <br>
+                Qize Jiang, <strong>Xianliang Huang</strong>, Hao Zhang, Weiwei Sun
+                <br>
+                <em>ICML</em>, 2026, under review
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">SSOR-GS: Seamless Small Objects Removal via 3D Gaussian Splatting</span>
+                <br>
+                <strong>Xianliang Huang</strong>, Jiajie Gou, Mingkai Liu, Qize Jiang, Dikai Fan, Yuewen Ma, Xiao Liu, Hao Zhang
+                <br>
+                <em>ICME</em>, 2026, under review
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">LLMs Powers Controllable Distractor Generation and Removal with Gaussian Splatting</span>
+                <br>
+                <strong>Xianliang Huang</strong>*, Chen Xiao*, Jiajie Gou, Yixin Ren, Jihong Guan, Shuigeng Zhou
+                <br>
+                <em>ICASSP</em>, 2026, under review
+              </td>
+            </tr>
+
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <span class="papertitle">Gaussian Eraser: Seamless 3D Scene Inpainting via Region Score Distillation</span>
+                <br>
+                Jingke Zhou, Chenhang Ma, Mingkai Liu, Ruihan Hou, Weichen Zhan, <strong>Xianliang Huang</strong>*
+                <br>
+                <em>ICME</em>, 2026, under review
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px 10px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Awards</h2>
+                <ul class="compact-list">
+                  <li><a href="https://uga-mobility-lab.github.io/.github/papers/mace.html"><strong>Best Paper Award</strong></a> for the preliminary version of <a href="data/MACE/">MACE</a>, Edge AI for Robotics Workshop, IROS 2025, Hangzhou, China</li>
+                  <li><a href="https://localizoo.com/workshop/"><strong>1st Place</strong></a>, CroCoDL Challenge at the ICCV 2025 Workshop on Large-Scale Cross-Device Localization, as a member of the PICO team at ByteDance (<a href="https://localizoo.com/static/CroCoDL_ICCV_2025/Report_PICO_Bytedance_Inc.pdf">technical report</a>)</li>
+                  <li>Outstanding Graduate of Fudan University</li>
+                  <li>Outstanding Student of Fudan University</li>
+                  <li>First Class Scholarship for Doctoral Students at Fudan University</li>
+                  <li>Three-A Student of Xiamen University</li>
+                  <li>Outstanding Student Leader at the School of Electronics, Xiamen University</li>
+                  <li>Provincial Second Prize and First Prize in the 8th and 9th National Chinese University Student Mathematics Competitions</li>
+                  <li>Second Prize in the APMCM Asia-Pacific Mathematical Contest in Modeling</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Projects</h2>
+                <ul class="compact-list">
+                  <li>Participated in national key R&D projects on fast multi-parameter electromagnetic scattering computation for airborne composite field sources</li>
+                  <li>Participated in national key R&D projects on joint electromagnetic inversion and imaging</li>
+                  <li>Participated in a Hikvision collaborative project on large-scale high-potential data annotation and vector-scalar coordination</li>
+                  <li>Participated in a human-body measurement project based on reconstructed body meshes and human foundation models</li>
+                </ul>
+              </td>
+            </tr>
+            <tr>
+              <td style="padding:16px;width:100%;vertical-align:middle">
+                <h2>Experience</h2>
+                <ul class="compact-list">
+                  <li>World Model Algorithm Researcher, ByteDance, 2025.07-present</li>
+                  <li>Large Model Algorithm Research Intern, Casco Signal, 2025.03-2025.06</li>
+                  <li>Algorithm Intern, Hikvision, 2024.03-2024.09</li>
+                  <li>Algorithm Researcher, Beijing DeepSun Technology Co., 2021.06-2021.09</li>
+                </ul>
+              </td>
+            </tr>
+          </tbody></table>
+
+          <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;"><tbody>
+            <tr>
+              <td style="padding:0px">
+                <br>
+                <p style="text-align:right;font-size:small;">
+                  Website maintained by Xianliang Huang.
+                </p>
+              </td>
+            </tr>
+          </tbody></table>
+        </td>
+      </tr>
+    </table>
+  </body>
+</html>
