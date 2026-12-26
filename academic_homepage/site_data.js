@@ -104,6 +104,14 @@ window.SITE_DATA = {
     },
     {
       "date": "2025",
+      "text": "An early version of MACE won the Best Paper Award at the Edge AI for Robotics Workshop at IROS in Hangzhou."
+    },
+    {
+      "date": "2025",
+      "text": "Our PICO team at ByteDance won the CroCoDL Challenge at ICCV with a method for mapping and localization across devices."
+    },
+    {
+      "date": "2025",
       "text": "A Focused Human Body Model for Accurate Anthropometric Measurements Extraction accepted to CVPR 2025."
     },
     {
@@ -116,6 +124,19 @@ window.SITE_DATA = {
     }
   ],
   "publications": [
+    {
+      "title": "MACE: Mixture-of-Experts Accelerated Coordinate Encoding for Large-Scale Scene Localization and Rendering",
+      "authors": "Mingkai Liu, Dikai Fan, Haohua Que, Haojia Gao, Xiao Liu, Shuxue Peng, Meixia Lin, Shengyu Gu, Ruicong Ye, Wanli Qiu, Handong Yao, Ruopeng Zhang, Xianliang Huang",
+      "venue": "ICRA, 2026",
+      "note": "An early version won the Best Paper Award at the Edge AI for Robotics Workshop, IROS 2025.",
+      "abstract": "MACE activates a single expert for each query to reduce the cost of camera localization in large scenes. It also predicts 3D Gaussians for rendering.",
+      "tags": ["Visual Localization", "Mixture of Experts", "3DGS"],
+      "links": [
+        { "label": "Project", "url": "../data/MACE/" },
+        { "label": "Paper", "url": "https://doi.org/10.1109/ICRA57385.2026.11696040" },
+        { "label": "PDF", "url": "../data/MACE/MACE.pdf" }
+      ]
+    },
     {
       "title": "IDDR-NGP: Incorporating Detectors for Distractor Removal with Instant Neural Radiance Field",
       "authors": "Xianliang Huang, Jiajie Gou, Shuhang Chen, Zhizhou Zhong, Jihong Guan, Shuigeng Zhou",
@@ -321,6 +342,19 @@ window.SITE_DATA = {
     }
   ],
   "honors": [
+    {
+      "text": "Best Paper Award for an early version of MACE, Edge AI for Robotics Workshop, IROS 2025",
+      "links": [
+        { "label": "Award details", "url": "https://uga-mobility-lab.github.io/.github/papers/mace.html" }
+      ]
+    },
+    {
+      "text": "1st Place, CroCoDL Challenge, ICCV 2025 Workshop on Large-Scale Cross-Device Localization, PICO team at ByteDance",
+      "links": [
+        { "label": "Team standings", "url": "https://localizoo.com/workshop/" },
+        { "label": "Technical report", "url": "https://localizoo.com/static/CroCoDL_ICCV_2025/Report_PICO_Bytedance_Inc.pdf" }
+      ]
+    },
     "Outstanding Graduate, Fudan University",
     "Outstanding Student, Fudan University",
     "First-Class Doctoral Scholarship, Fudan University",

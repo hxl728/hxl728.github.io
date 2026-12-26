@@ -134,7 +134,10 @@
   const honorsService = $("honors-service");
   if (honorsService) {
     honorsService.innerHTML = `
-      <ul class="simple-list">${(data.honors || []).map(x => `<li>${escapeHtml(x)}</li>`).join("")}</ul>
+      <ul class="simple-list">${(data.honors || []).map(item => {
+        if (typeof item === "string") return `<li>${escapeHtml(item)}</li>`;
+        return `<li>${escapeHtml(item.text)}<div class="pub-links">${renderLinks(item.links)}</div></li>`;
+      }).join("")}</ul>
       <ul class="simple-list">${(data.service || []).map(x => `<li>${escapeHtml(x)}</li>`).join("")}</ul>
     `;
   }
